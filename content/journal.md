@@ -2,6 +2,8 @@
 title: Journal
 ---
 
+![[journal/2026-12-05]]
+
 ![[journal/2026-11-28]]
 
 ![[journal/2026-09-22]]
