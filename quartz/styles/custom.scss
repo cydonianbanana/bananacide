@@ -81,9 +81,13 @@ a.item-card {
 }
 
 // 本文を両端揃えにする（スマホで右端がガタつくのを防ぐ）
+// - 幅を 1 文字（1em）の倍数に切り下げ、和文だけの行に余りの隙間が配られないようにする
+// - 行末の句読点をぶら下げ、禁則の追い出しで 1 行だけ字間が開くのを防ぐ（Safari のみ有効）
 article {
   p,
   li {
     text-align: justify;
+    width: round(down, 100%, 1em);
+    hanging-punctuation: allow-end;
   }
 }
