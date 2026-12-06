@@ -79,3 +79,11 @@ a.item-card {
     font-size: 0.85em;
   }
 }
+
+// 本文を両端揃えにする（スマホで右端がガタつくのを防ぐ）
+article {
+  p,
+  li {
+    text-align: justify;
+  }
+}
