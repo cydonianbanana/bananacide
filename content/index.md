@@ -2,11 +2,11 @@
 title: bananacide
 ---
 
-## [[journal|Journal]]
+## [[journal/index|Journal]]
 
-## [[blog|Blog]]
+## [[blog/index|Blog]]
 
-## [[works|Works]]
+## [[works/index|Works]]
 
 ---
 

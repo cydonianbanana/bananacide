@@ -19,4 +19,4 @@ source: 30_Works/11_飛石/飛石.md
 
 ## 関連
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]

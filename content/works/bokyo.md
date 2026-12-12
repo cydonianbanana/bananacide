@@ -20,4 +20,4 @@ notes: true
 
 ## 関連
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]

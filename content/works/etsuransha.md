@@ -23,4 +23,4 @@ mono: true
 
 スピンオフに[[works/ryoshuzu|虜囚図]]がある。本作の映写機が映していた月面図を舞台にした掌編。
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]

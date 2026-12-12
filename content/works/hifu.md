@@ -19,4 +19,4 @@ source: 30_Works/04_皮膚のない太陽/皮膚のない太陽.md
 
 ## 関連
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]

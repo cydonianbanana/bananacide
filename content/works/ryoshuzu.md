@@ -20,4 +20,4 @@ source: 30_Works/15_閲覧者/虜囚図.md
 
 本編は[[works/etsuransha|閲覧者]]。
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]

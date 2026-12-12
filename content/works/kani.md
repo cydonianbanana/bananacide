@@ -19,4 +19,4 @@ source: 30_Works/10_蟹と待ち合わせ/蟹と待ち合わせ.md
 
 ## 関連
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]

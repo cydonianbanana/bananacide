@@ -19,4 +19,4 @@ score: 30_Works/09_筐体反転/_台本.md
 
 ## 関連
 
-[[works|作品一覧]]
+[[works/index|作品一覧]]
